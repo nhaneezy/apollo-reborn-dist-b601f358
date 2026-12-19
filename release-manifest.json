@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-14T03:22:21Z",
+  "updatedAt": "2026-12-04T21:05:49Z",
   "sourceURL": "https://raw.githubusercontent.com/nhaneezy/apollo-reborn-dist-b601f358/main/apps.json",
   "release": {
-    "tag": "v1.15.11_4.1.0",
+    "tag": "v1.15.11_4.2.0",
     "upstreamRepo": "Apollo-Reborn/Apollo-Reborn",
     "bundleIdentifier": "com.nhanpham.ApolloReborn",
-    "version": "4.1.0",
-    "buildVersion": "304"
+    "version": "4.2.0",
+    "buildVersion": "305"
   },
   "asset": {
-    "name": "Apollo-Reborn-4.1.0-GLASS-com.nhanpham.ApolloReborn.ipa",
-    "size": 129116350,
-    "sha256": "ae4f4f1fde935a7ff2bdb8f46ceb662bdf314c25362887b42bc055b0bf461c2e",
-    "downloadURL": "https://github.com/nhaneezy/apollo-reborn-dist-b601f358/releases/download/v1.15.11_4.1.0/Apollo-Reborn-4.1.0-GLASS-com.nhanpham.ApolloReborn.ipa"
+    "name": "Apollo-Reborn-4.2.0-GLASS-com.nhanpham.ApolloReborn.ipa",
+    "size": 134713904,
+    "sha256": "0712ca81cc30191eef33069869011e40a4d35d131f37f9eb2f4a1f40c8bbde27",
+    "downloadURL": "https://github.com/nhaneezy/apollo-reborn-dist-b601f358/releases/download/v1.15.11_4.2.0/Apollo-Reborn-4.2.0-GLASS-com.nhanpham.ApolloReborn.ipa"
   }
 }
